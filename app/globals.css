@@ -13,3 +13,12 @@ html {
 body {
   font-family: var(--font-poppins);
 }
+
+/* Loading animation delays */
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}

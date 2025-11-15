@@ -3,6 +3,7 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ChatBot from '@/components/ChatBot'
+import PageLoader from '@/components/PageLoader'
 
 const poppins = Poppins({
   weight: ['300', '400', '600', '700'],
@@ -70,6 +71,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={poppins.variable}>
       <body className="font-poppins">
+        <PageLoader />
         <Header />
         <main>{children}</main>
         <Footer />
