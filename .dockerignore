@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+.next/cache
+
+# Local envs and secrets
+.env*
+!.env.example
+
+# Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor files
+.DS_Store
+*.swp
+*.swo
+.idea
+.vscode
+
+# Build artifacts
+.next/trace
+.next/types
