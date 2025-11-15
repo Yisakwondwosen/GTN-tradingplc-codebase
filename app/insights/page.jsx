@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import AnimatedSection from '@/components/AnimatedSection'
 
 export const metadata = {
   title: 'Insights & News - GTN Trading PLC',
@@ -66,6 +67,7 @@ export default function InsightsPage() {
   return (
     <div>
       {/* Hero Section */}
+      <AnimatedSection animation="fade" delay={0}>
       <section className="relative py-24 bg-gtn-teal">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -76,8 +78,10 @@ export default function InsightsPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Featured Article */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-16 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="bg-gtn-cream rounded-lg shadow-xl overflow-hidden">
@@ -116,8 +120,10 @@ export default function InsightsPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* All Insights Grid */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-16 bg-gtn-cream">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gtn-teal mb-10">Latest Insights</h2>
@@ -161,8 +167,10 @@ export default function InsightsPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Newsletter Subscription */}
+      <AnimatedSection animation="scale" delay={100}>
       <section className="py-20 bg-gtn-teal">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex justify-center mb-6">
@@ -194,8 +202,10 @@ export default function InsightsPage() {
           </form>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Categories Section */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-16 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gtn-teal mb-10 text-center">Explore by Category</h2>
@@ -215,6 +225,7 @@ export default function InsightsPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
     </div>
   )
 }

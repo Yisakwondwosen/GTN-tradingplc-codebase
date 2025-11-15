@@ -1,10 +1,12 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import AnimatedSection from '@/components/AnimatedSection'
 
 export default function Home() {
   return (
     <div>
       {/* Hero Section */}
+      <AnimatedSection animation="fade" delay={0}>
       <section className="relative min-h-screen flex items-center justify-center bg-gtn-teal py-12 lg:py-0">
         <div className="absolute inset-0 bg-black opacity-70"></div>
         <Image
@@ -69,8 +71,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Our Sectors Overview */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-gtn-cream">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -143,8 +147,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* About Us Teaser */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -177,8 +183,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Brand Values Section */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-gtn-teal">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -251,8 +259,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Final CTA Section */}
+      <AnimatedSection animation="scale" delay={100}>
       <section className="py-20 bg-gtn-cream">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-gtn-teal mb-6">Let&apos;s Build Together</h2>
@@ -267,6 +277,7 @@ export default function Home() {
           </Link>
         </div>
       </section>
+      </AnimatedSection>
     </div>
   )
 }

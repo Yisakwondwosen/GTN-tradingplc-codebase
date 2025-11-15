@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import AnimatedSection from '@/components/AnimatedSection'
 
 export const metadata = {
   title: 'About Us - GTN Trading PLC',
@@ -9,6 +10,7 @@ export default function AboutPage() {
   return (
     <div>
       {/* Hero Section */}
+      <AnimatedSection animation="fade" delay={0}>
       <section className="relative py-24 bg-gtn-teal">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -19,8 +21,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Our Story */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -51,8 +55,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Mission & Vision */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-gtn-cream">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -89,8 +95,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* Our Values - Detailed */}
+      <AnimatedSection animation="fade-up" delay={100}>
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -171,8 +179,10 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
 
       {/* CTA Section */}
+      <AnimatedSection animation="scale" delay={100}>
       <section className="py-20 bg-gtn-teal">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">Ready to Partner with Us?</h2>
@@ -187,6 +197,7 @@ export default function AboutPage() {
           </a>
         </div>
       </section>
+      </AnimatedSection>
     </div>
   )
 }
