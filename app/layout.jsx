@@ -1,16 +1,8 @@
-import { Poppins } from 'next/font/google'
 import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ChatBot from '@/components/ChatBot'
 import PageLoader from '@/components/PageLoader'
-
-const poppins = Poppins({
-  weight: ['300', '400', '600', '700'],
-  subsets: ['latin'],
-  variable: '--font-poppins',
-  display: 'swap',
-})
 
 export const metadata = {
   title: 'GTN Trading PLC - Solutions Beyond Boundaries',
@@ -69,7 +61,15 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={poppins.variable}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body className="font-poppins">
         <PageLoader />
         <Header />
