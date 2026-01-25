@@ -32,3 +32,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+*.zip
+*.tar.gz
+deploy.zip
+final_deploy.zip
+deploy.tar.gz
