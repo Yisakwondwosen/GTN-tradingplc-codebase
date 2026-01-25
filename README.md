@@ -176,7 +176,7 @@ vercel
 
 For questions or support, contact:
 - **Email:** info@gtntrading.com
-- **Phone:** +251 11 XXX XXXX
+- **Phone:** +251929296548
 - **Address:** Addis Ababa, Ethiopia
 
 ## 📜 License
