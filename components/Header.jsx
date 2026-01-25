@@ -8,9 +8,10 @@ export default function Header() {
 
   const navigation = [
     { name: 'Home', href: '/' },
-    { name: 'About Us', href: '/about' },
-    { name: 'Our Sectors', href: '/sectors' },
-    { name: 'Insights', href: '/insights' },
+    { name: 'About', href: '/about' },
+    { name: 'Services', href: '/services' },
+    { name: 'Logistics', href: '/logistics' },
+    { name: 'Partners', href: '/partners' },
     { name: 'Contact', href: '/contact' },
   ]
 
@@ -20,7 +21,7 @@ export default function Header() {
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link href="/" className="text-2xl font-bold text-white">
+            <Link href="/" className="text-2xl font-bold font-heading text-white tracking-wide">
               GTN TRADING PLC
             </Link>
           </div>
@@ -31,16 +32,16 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-white hover:text-gtn-accent transition-colors duration-200 font-medium"
+                className="text-white hover:text-gtn-accent transition-colors duration-200 font-medium font-body"
               >
                 {item.name}
               </Link>
             ))}
             <Link
               href="/contact"
-              className="bg-gtn-accent text-gtn-teal px-6 py-2.5 rounded-md font-bold hover:bg-opacity-90 transition-all duration-200"
+              className="bg-gtn-accent text-white px-6 py-2.5 rounded-md font-bold font-heading hover:bg-opacity-90 transition-all duration-200 shadow-md"
             >
-              Get in Touch
+              Get a Quote
             </Link>
           </div>
 
