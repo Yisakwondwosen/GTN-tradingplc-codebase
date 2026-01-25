@@ -11,21 +11,21 @@ export default function ChatBot() {
   const messagesEndRef = useRef(null)
 
   const languages = {
-    am: { name: 'አማርኛ', flag: '🇪🇹' },
-    en: { name: 'English', flag: '🇬🇧' },
-    ar: { name: 'العربية', flag: '🇸🇦' },
+    am: { name: 'አማርኛ' },
+    en: { name: 'English' },
+    om: { name: 'Afaan Oromoo' },
   }
 
   const placeholders = {
     am: 'መልእክትዎን እዚህ ይጻፉ...',
     en: 'Type your message here...',
-    ar: 'اكتب رسالتك هنا...',
+    om: 'Ergaa kee asitti barreessi...',
   }
 
   const welcomeMessages = {
     am: 'ሰላም! እንኳን ወደ GTN Trading PLC በደህና መጡ። እንዴት ልርዳዎ?',
     en: 'Hello! Welcome to GTN Trading PLC. How can I help you today?',
-    ar: 'مرحبا! مرحبا بك في GTN Trading PLC. كيف يمكنني مساعدتك اليوم؟',
+    om: 'Akkam! Baga nagaan gara GTN Trading PLC dhuftan. Maal isin gargaaruu?',
   }
 
   useEffect(() => {
@@ -51,7 +51,7 @@ export default function ChatBot() {
 
     const userMessage = inputMessage.trim()
     setInputMessage('')
-    
+
     // Add user message to chat
     const newMessages = [...messages, { role: 'user', content: userMessage }]
     setMessages(newMessages)
@@ -75,20 +75,20 @@ export default function ChatBot() {
       if (data.success) {
         setMessages([...newMessages, { role: 'assistant', content: data.message }])
       } else {
-        setMessages([...newMessages, { 
-          role: 'assistant', 
-          content: language === 'am' 
-            ? 'ይቅርታ፣ ችግር ገጥሞናል። እባክዎ እንደገና ይሞክሩ።' 
-            : 'Sorry, there was an error. Please try again.' 
+        setMessages([...newMessages, {
+          role: 'assistant',
+          content: language === 'am'
+            ? 'ይቅርታ፣ ችግር ገጥሞናል። እባክዎ እንደገና ይሞክሩ።'
+            : 'Sorry, there was an error. Please try again.'
         }])
       }
     } catch (error) {
       console.error('Chat error:', error)
-      setMessages([...newMessages, { 
-        role: 'assistant', 
-        content: language === 'am' 
-          ? 'ይቅርታ፣ ችግር ገጥሞናል። እባክዎ እንደገና ይሞክሩ።' 
-          : 'Sorry, there was an error. Please try again.' 
+      setMessages([...newMessages, {
+        role: 'assistant',
+        content: language === 'am'
+          ? 'ይቅርታ፣ ችግር ገጥሞናል። እባክዎ እንደገና ይሞክሩ።'
+          : 'Sorry, there was an error. Please try again.'
       }])
     } finally {
       setIsLoading(false)
@@ -108,7 +108,7 @@ export default function ChatBot() {
       {/* Chat Toggle Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 right-6 z-50 bg-gtn-accent hover:bg-gtn-accent/90 text-white rounded-full p-4 shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center"
+        className="fixed bottom-6 right-6 z-50 bg-gtn-accent hover:bg-gtn-accent/90 text-gtn-teal rounded-full p-4 shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center"
         aria-label="Toggle chat"
       >
         {isOpen ? (
@@ -138,20 +138,19 @@ export default function ChatBot() {
                 </svg>
               </button>
             </div>
-            
+
             {/* Language Selector */}
             <div className="flex gap-2">
-              {Object.entries(languages).map(([code, { name, flag }]) => (
+              {Object.entries(languages).map(([code, { name }]) => (
                 <button
                   key={code}
                   onClick={() => handleLanguageChange(code)}
-                  className={`px-3 py-1 rounded-full text-sm transition-all ${
-                    language === code
-                      ? 'bg-white text-gtn-teal font-semibold'
-                      : 'bg-white/20 hover:bg-white/30'
-                  }`}
+                  className={`px-3 py-1 rounded-full text-sm transition-all ${language === code
+                    ? 'bg-white text-gtn-teal font-semibold'
+                    : 'bg-white/20 hover:bg-white/30'
+                    }`}
                 >
-                  {flag} {name}
+                  {name}
                 </button>
               ))}
             </div>
@@ -165,11 +164,10 @@ export default function ChatBot() {
                 className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
               >
                 <div
-                  className={`max-w-[80%] rounded-2xl px-4 py-2 ${
-                    msg.role === 'user'
-                      ? 'bg-gtn-accent text-white'
-                      : 'bg-white text-gray-800 shadow-sm border border-gray-200'
-                  }`}
+                  className={`max-w-[80%] rounded-2xl px-4 py-2 ${msg.role === 'user'
+                    ? 'bg-gtn-accent text-gtn-teal'
+                    : 'bg-white text-gray-800 shadow-sm border border-gray-200'
+                    }`}
                 >
                   <p className="text-sm whitespace-pre-wrap break-words">{msg.content}</p>
                 </div>
@@ -203,7 +201,7 @@ export default function ChatBot() {
               <button
                 type="submit"
                 disabled={isLoading || !inputMessage.trim()}
-                className="bg-gtn-accent hover:bg-gtn-accent/90 text-white rounded-full p-2 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="bg-gtn-accent hover:bg-gtn-accent/90 text-gtn-teal rounded-full p-2 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />

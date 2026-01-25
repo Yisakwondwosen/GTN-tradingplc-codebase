@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { useState } from 'react'
 
 export default function Header() {
@@ -10,7 +11,6 @@ export default function Header() {
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
     { name: 'Services', href: '/services' },
-    { name: 'Logistics', href: '/logistics' },
     { name: 'Partners', href: '/partners' },
     { name: 'Contact', href: '/contact' },
   ]
@@ -20,11 +20,17 @@ export default function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
-          <div className="flex-shrink-0">
-            <Link href="/" className="text-2xl font-bold font-heading text-white tracking-wide">
-              GTN TRADING PLC
-            </Link>
-          </div>
+          <Link href="/" className="flex items-center">
+            <div className="relative h-16 w-52 transition-transform hover:scale-105 duration-300">
+              <Image
+                src="/assets/gtn-logo-header.png"
+                alt="GTN Trading PLC"
+                fill
+                className="object-contain object-left"
+                priority
+              />
+            </div>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex md:items-center md:space-x-8">
@@ -38,8 +44,8 @@ export default function Header() {
               </Link>
             ))}
             <Link
-              href="/contact"
-              className="bg-gtn-accent text-white px-6 py-2.5 rounded-md font-bold font-heading hover:bg-opacity-90 transition-all duration-200 shadow-md"
+              href="/quote"
+              className="border-2 border-gtn-accent text-gtn-accent px-6 py-2.5 rounded-md font-bold font-heading hover:bg-gtn-accent hover:text-gtn-teal transition-all duration-200"
             >
               Get a Quote
             </Link>
@@ -81,11 +87,11 @@ export default function Header() {
                 </Link>
               ))}
               <Link
-                href="/contact"
+                href="/quote"
                 onClick={() => setMobileMenuOpen(false)}
-                className="block mx-3 mt-4 bg-gtn-accent text-gtn-teal px-6 py-2.5 rounded-md font-bold text-center hover:bg-opacity-90 transition-all duration-200"
+                className="block mx-3 mt-4 border-2 border-gtn-accent text-gtn-accent px-6 py-2.5 rounded-md font-bold font-heading text-center hover:bg-gtn-accent hover:text-gtn-teal transition-all duration-200"
               >
-                Get in Touch
+                Get a Quote
               </Link>
             </div>
           </div>

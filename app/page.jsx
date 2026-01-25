@@ -2,282 +2,307 @@ import Link from 'next/link'
 import Image from 'next/image'
 import AnimatedSection from '@/components/AnimatedSection'
 
+
+export const metadata = {
+  title: 'GTN Trading PLC - Solutions Beyond Boundaries',
+  description: 'Bridging the gap between Creative Strategy, Global Supply, and Humanitarian Impact. Your trusted partner in Ethiopia.',
+  keywords: ['Import Export Ethiopia', 'Creative Agency Addis Ababa', 'Humanitarian Logistics', 'Event Organizing Ethiopia', 'GTN Trading'],
+}
+
 export default function Home() {
   return (
-    <div>
+    <div className="bg-white overflow-hidden">
       {/* Hero Section */}
       <AnimatedSection animation="fade" delay={0}>
-      <section className="relative min-h-screen flex items-center justify-center bg-gtn-teal py-12 lg:py-0">
-        <div className="absolute inset-0 bg-black opacity-70"></div>
-        <Image
-          src="/gtn-hero.png"
-          alt="GTN Trading hero"
-          fill
-          sizes="100vw"
-          className="object-cover -z-10"
-          priority
-        />
-        <div className="relative z-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full h-full">
-          <div className="flex flex-col lg:flex-row items-end justify-center gap-8 lg:gap-12 h-full">
-            {/* Text Content */}
-            <div className="text-center lg:text-left lg:flex-1 mb-8 lg:mb-16">
-              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-4">
-                GTN TRADING PLC
+        <section className="relative min-h-[90vh] flex items-center justify-center bg-gtn-teal py-10 lg:py-0 overflow-hidden">
+          {/* Creative Background Elements */}
+          <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+          <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gtn-accent/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4 pointer-events-none"></div>
+
+          {/* Grid Pattern Overlay */}
+          <div className="absolute inset-0 z-0 opacity-10" style={{ backgroundImage: 'radial-gradient(#DBFB1E 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
+
+          <div className="absolute inset-0 bg-gradient-to-r from-gtn-teal via-gtn-teal/90 to-transparent z-0"></div>
+
+          <Image
+            src="/ethiopian-hero-female.png"
+            alt="GTN Trading female leadership and logistics"
+            fill
+            sizes="100vw"
+            className="object-cover -z-10 mix-blend-overlay opacity-50"
+            priority
+          />
+
+          <div className="relative z-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full h-full flex flex-col justify-center">
+            <div className="max-w-4xl pt-0">
+
+              <h1 className="text-6xl sm:text-7xl lg:text-8xl font-bold font-heading text-white mb-8 leading-none tracking-tight">
+                Solutions <br />
+                <span className="relative inline-block">
+                  <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-gtn-accent to-white">Beyond</span>
+                  <svg className="absolute w-full h-3 -bottom-1 left-0 text-gtn-accent opacity-60" viewBox="0 0 100 10" preserveAspectRatio="none">
+                    <path d="M0 5 Q 50 10 100 5 L 100 10 L 0 10 Z" fill="currentColor" />
+                  </svg>
+                </span> <br />
+                Boundaries.
               </h1>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-gtn-accent mb-8">
-                Solutions Beyond Boundaries.
-              </h2>
-              <p className="text-xl sm:text-2xl text-white mb-10 font-light">
-                A dynamic multi-sector company delivering excellence in Import/Export, Advertising, and Event Organizing
+              <p className="text-xl sm:text-2xl text-gray-200 mb-12 font-body font-light leading-relaxed max-w-2xl border-l-4 border-gtn-accent pl-6">
+                Bridging the gap between <strong className="font-bold text-white">Creative Strategy</strong>, <strong className="font-bold text-white">Global Supply</strong>, and <strong className="font-bold text-white">Humanitarian Impact</strong>.
               </p>
-              <Link
-                href="/sectors"
-                className="inline-block bg-gtn-accent text-gtn-teal px-8 py-4 rounded-lg text-lg font-bold hover:bg-opacity-90 transition-all duration-200 shadow-lg"
-              >
-                Explore Our Services
-              </Link>
-              
-              {/* Basquiat-style Arrow */}
-              <div className="mt-12 flex justify-center lg:justify-start">
-                <svg width="120" height="80" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg" className="animate-bounce">
-                  <path d="M60 5 L62 25 L58 25 Z M60 25 L60 55 M60 55 L45 65 M60 55 L75 65 M58 30 L62 30 M58 40 L62 40 M58 50 L62 50" 
-                    stroke="#FFC300" 
-                    strokeWidth="4" 
-                    strokeLinecap="round" 
-                    strokeLinejoin="round"
-                    style={{ filter: 'drop-shadow(2px 2px 0px rgba(0,0,0,0.3))' }}
-                  />
-                  <path d="M55 15 L50 20 M65 15 L70 20 M52 35 L47 40 M68 35 L73 40" 
-                    stroke="#FFC300" 
-                    strokeWidth="3" 
-                    strokeLinecap="round"
-                    opacity="0.7"
-                  />
+              <div className="flex flex-col sm:flex-row gap-6">
+                <Link
+                  href="/services"
+                  className="inline-block border-2 border-white text-white px-10 py-5 rounded-none rounded-tl-2xl text-lg font-bold font-heading hover:bg-white hover:text-gtn-teal transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-white/50"
+                >
+                  Explore Services
+                </Link>
+                <Link
+                  href="/contact"
+                  className="inline-block border-2 border-white text-white px-10 py-5 rounded-none rounded-tl-2xl text-lg font-bold font-heading hover:bg-white hover:text-gtn-teal transition-all duration-300"
+                >
+                  Partner With Us
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      </AnimatedSection>
+
+      {/* Our Sectors Overview - Creative Cards */}
+      <AnimatedSection animation="fade-up" delay={100}>
+        <section className="py-32 bg-gtn-neutral-light relative">
+          <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-gtn-teal to-transparent opacity-10"></div>
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col md:flex-row justify-between items-end mb-20">
+              <div className="max-w-2xl">
+                <h2 className="text-5xl font-bold font-heading text-gtn-teal mb-6">Our Core Pillars</h2>
+                <p className="text-xl text-gray-600 font-body leading-relaxed">
+                  We don&apos;t just deliver services; we craft ecosystems of efficiency. Combining creativity and logistical power to meet your needs.
+                </p>
+              </div>
+              <div className="hidden md:block mb-2">
+                <svg className="w-32 h-8 text-gtn-accent" viewBox="0 0 100 24" fill="none">
+                  <path d="M0 12h100M85 3l15 9-15 9" stroke="currentColor" strokeWidth="2" />
                 </svg>
               </div>
             </div>
-            
-            {/* Hero Image */}
-            <div className="flex-shrink-0 relative">
-              <Image
-                src="/gtn-hero.png"
-                alt="GTN Trading"
-                width={520}
-                height={1076}
-                className="rounded-lg shadow-2xl"
-                priority
-              />
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+              {/* Creative Card */}
+              <div className="group relative bg-white rounded-[2rem] p-8 shadow-xl transition-all duration-500 hover:-translate-y-4 hover:shadow-2xl z-10">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-gtn-cream rounded-bl-[100px] z-0 group-hover:bg-gtn-teal group-hover:scale-[20] transition-all duration-700 ease-in-out rounded-tr-[2rem]"></div>
+                <div className="relative z-10">
+
+                  <h3 className="text-3xl font-bold font-heading text-gtn-teal mb-4 group-hover:text-white transition-colors duration-300">Creative & Advertising</h3>
+                  <p className="text-gray-600 mb-8 font-body group-hover:text-gtn-cream/90 transition-colors duration-300">
+                    Branding, communication campaigns, and corporate events that get your message across.
+                  </p>
+                  <Link href="/services#creative" className="inline-flex items-center text-gtn-accent font-bold group-hover:text-white transition-colors">
+                    Explore <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                  </Link>
+                </div>
+              </div>
+
+              {/* Humanitarian Card */}
+              <div className="group relative bg-gtn-teal rounded-[2rem] p-8 shadow-xl transition-all duration-500 hover:-translate-y-4 hover:shadow-2xl z-10 md:-mt-8">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-bl-[100px] z-0 group-hover:bg-gtn-accent group-hover:scale-[20] transition-all duration-700 ease-in-out rounded-tr-[2rem]"></div>
+                <div className="relative z-10">
+
+                  <h3 className="text-3xl font-bold font-heading text-white mb-4 group-hover:text-gtn-teal transition-colors duration-300">Humanitarian Solutions</h3>
+                  <p className="text-gtn-cream mb-8 font-body group-hover:text-gtn-teal/80 transition-colors duration-300">
+                    Providing dignity kits, hygiene supplies, and rapid distribution to support communities in need.
+                  </p>
+                  <Link href="/services#humanitarian" className="inline-flex items-center text-gtn-accent font-bold group-hover:text-gtn-teal transition-colors">
+                    Explore <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                  </Link>
+                </div>
+              </div>
+
+              {/* Import Card */}
+              <div className="group relative bg-white rounded-[2rem] p-8 shadow-xl transition-all duration-500 hover:-translate-y-4 hover:shadow-2xl z-10">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-gtn-cream rounded-bl-[100px] z-0 group-hover:bg-gtn-teal group-hover:scale-[20] transition-all duration-700 ease-in-out rounded-tr-[2rem]"></div>
+                <div className="relative z-10">
+
+                  <h3 className="text-3xl font-bold font-heading text-gtn-teal mb-4 group-hover:text-white transition-colors duration-300">Import & Supply</h3>
+                  <p className="text-gray-600 mb-8 font-body group-hover:text-gtn-cream/90 transition-colors duration-300">
+                    Reliable sourcing and procurement for government, NGOs, and the private sector.
+                  </p>
+                  <Link href="/services#supply" className="inline-flex items-center text-gtn-accent font-bold group-hover:text-white transition-colors">
+                    Explore <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
       </AnimatedSection>
 
-      {/* Our Sectors Overview */}
+      {/* About Us Teaser - Creative Asymmetric Layout */}
       <AnimatedSection animation="fade-up" delay={100}>
-      <section className="py-20 bg-gtn-cream">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gtn-teal mb-4">Our Sectors</h2>
-            <p className="text-lg text-gray-700 max-w-2xl mx-auto">
-              We deliver comprehensive solutions across multiple industries, building partnerships that transcend boundaries.
-            </p>
-          </div>
+        <section className="py-24 bg-white overflow-hidden">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="relative">
+              {/* Decorative large text */}
+              <span className="absolute -top-24 -left-20 text-[200px] font-bold text-gray-50 opacity-60 z-0 font-heading select-none pointer-events-none">GTN</span>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Import & Export Card */}
-            <div className="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center mb-6">
-                <div className="w-16 h-16 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                </div>
-              </div>
-              <h3 className="text-2xl font-bold text-gtn-teal mb-4 text-center">Import & Export</h3>
-              <p className="text-gray-600 text-center mb-6">
-                Global trade solutions connecting markets across continents. We specialize in efficient logistics and seamless international commerce.
-              </p>
-              <div className="text-center">
-                <Link href="/sectors#import-export" className="text-gtn-teal font-semibold hover:text-gtn-accent transition-colors">
-                  Learn More →
-                </Link>
-              </div>
-            </div>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+                <div className="relative group">
+                  <div className="relative h-[600px] w-full bg-gtn-neutral-light rounded-[3rem] overflow-hidden border-8 border-white shadow-2xl rotate-2 group-hover:rotate-0 transition-all duration-700">
+                    <Image
+                      src="/assets/vision-of-unity.png"
+                      alt="Collaborative female-led team working together"
+                      fill
+                      className="object-cover scale-110 group-hover:scale-100 transition-transform duration-1000"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-gtn-teal/90 via-transparent to-transparent opacity-60"></div>
 
-            {/* Advertising Card */}
-            <div className="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center mb-6">
-                <div className="w-16 h-16 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
-                  </svg>
+                    <div className="absolute bottom-10 left-10 text-white">
+                      <p className="text-2xl font-heading">Empowering Growth.</p>
+                    </div>
+                  </div>
+                  {/* Offset border */}
+                  <div className="absolute top-10 -right-6 w-full h-full rounded-[3rem] border-2 border-gtn-teal -z-10 -rotate-2 group-hover:rotate-2 transition-all duration-700"></div>
                 </div>
-              </div>
-              <h3 className="text-2xl font-bold text-gtn-teal mb-4 text-center">Advertising</h3>
-              <p className="text-gray-600 text-center mb-6">
-                Creative campaigns that amplify your brand voice. From strategy to execution, we deliver impactful advertising solutions.
-              </p>
-              <div className="text-center">
-                <Link href="/sectors#advertising" className="text-gtn-teal font-semibold hover:text-gtn-accent transition-colors">
-                  Learn More →
-                </Link>
-              </div>
-            </div>
 
-            {/* Event Organizing Card */}
-            <div className="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center mb-6">
-                <div className="w-16 h-16 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-8 h-8 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                  </svg>
+                <div className="lg:pl-10">
+                  <h3 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-gtn-teal mb-6 lg:mb-8 leading-tight">
+                    Founded on a <br /><span>Vision of Unity</span>
+                  </h3>
+                  <p className="text-lg sm:text-xl text-gray-600 mb-6 lg:mb-8 font-body leading-relaxed">
+                    GTN Trading PLC was founded by three sisters with a shared goal. We believe that good collaboration and honest work lead to better results for everyone.
+                  </p>
+                  <div className="bg-gtn-cream/30 p-8 rounded-2xl mb-10 border-l-4 border-gtn-accent">
+                    <p className="text-lg text-gtn-teal font-medium font-body italic">
+                      &quot;<strong className="text-gtn-teal not-italic">Women Empowerment</strong> is at our core. We support women in leadership and promote inclusive business in Ethiopia.&quot;
+                    </p>
+                  </div>
+
+                  <Link
+                    href="/about"
+                    className="inline-flex items-center space-x-2 text-lg font-bold text-gtn-teal hover:text-gtn-accent transition-colors group"
+                  >
+                    <span>Read Our Full Story</span>
+                    <span className="w-8 h-8 rounded-full bg-gtn-teal text-white flex items-center justify-center group-hover:bg-gtn-accent group-hover:text-gtn-teal transition-all">
+                      <svg className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                    </span>
+                  </Link>
                 </div>
-              </div>
-              <h3 className="text-2xl font-bold text-gtn-teal mb-4 text-center">Event Organizing</h3>
-              <p className="text-gray-600 text-center mb-6">
-                Memorable experiences crafted with precision. From corporate conferences to cultural celebrations, we bring visions to life.
-              </p>
-              <div className="text-center">
-                <Link href="/sectors#events" className="text-gtn-teal font-semibold hover:text-gtn-accent transition-colors">
-                  Learn More →
-                </Link>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
       </AnimatedSection>
 
-      {/* About Us Teaser */}
+      {/* Graphic Values Section */}
+
       <AnimatedSection animation="fade-up" delay={100}>
-      <section className="py-20 bg-white">
+        <section className="py-24 bg-gtn-teal relative overflow-hidden">
+          {/* Subtle Background Gradient for Depth */}
+          <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-transparent pointer-events-none"></div>
+
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+            {/* Header */}
+            <div className="text-center mb-16">
+              <span className="text-gtn-accent font-bold tracking-[0.2em] text-sm uppercase mb-4 block">What Drives Us</span>
+              <h2 className="text-5xl md:text-6xl font-bold font-heading text-white mb-8">Our Core Values</h2>
+              <div className="w-24 h-1.5 bg-gtn-accent mx-auto rounded-full shadow-[0_0_15px_rgba(219,251,30,0.6)]"></div>
+            </div>
+
+            {/* Values Grid */}
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+              {[
+                { name: 'Integrity', icon: (props) => <Image src="/icons/integrity.png" alt="Integrity" width={40} height={40} className={`${props.className} !w-9 !h-9 object-contain invert mix-blend-screen opacity-90 transition-all duration-300 group-hover:opacity-100`} /> },
+                { name: 'Quality', icon: (props) => <Image src="/icons/quality.png" alt="Quality" width={40} height={40} className={`${props.className} !w-9 !h-9 object-contain invert mix-blend-screen opacity-90 transition-all duration-300 group-hover:opacity-100`} /> },
+                { name: 'Customer Focus', icon: (props) => <Image src="/icons/customer.png" alt="Customer Focus" width={40} height={40} className={`${props.className} !w-9 !h-9 object-contain invert mix-blend-screen opacity-90 transition-all duration-300 group-hover:opacity-100`} /> },
+                { name: 'Innovation', icon: (props) => <Image src="/icons/innovation.png" alt="Innovation" width={40} height={40} className={`${props.className} !w-9 !h-9 object-contain invert mix-blend-screen opacity-90 transition-all duration-300 group-hover:opacity-100`} /> },
+                { name: 'Women Empowerment', icon: (props) => <Image src="/icons/women-empowerment.png" alt="Women Empowerment" width={40} height={40} className={`${props.className} !w-9 !h-9 object-contain invert mix-blend-screen opacity-90 transition-all duration-300 group-hover:opacity-100`} /> }
+              ].map((value, idx) => (
+                <div key={idx} className="group relative">
+                  <div className="aspect-square p-6 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-gtn-accent/50 transition-all duration-300 flex flex-col items-center justify-center text-center">
+                    <div className="w-14 h-14 rounded-full border-2 border-gtn-accent flex items-center justify-center mb-6 group-hover:bg-gtn-accent group-hover:text-gtn-teal text-gtn-accent transition-all duration-300">
+                      <value.icon className="w-7 h-7" />
+                    </div>
+                    <h3 className="text-lg font-bold font-heading text-white">{value.name}</h3>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      </AnimatedSection>
+
+      {/* Partners Preview Ticker */}
+      <section className="py-20 bg-white border-b border-gray-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="relative h-96 lg:h-full min-h-[400px]">
-              <Image
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070"
-                alt="Collaborative team working together"
-                fill
-                className="object-cover rounded-lg shadow-xl"
-              />
+          <h3 className="text-center text-gray-500 font-heading font-semibold uppercase tracking-widest mb-12">Trusted By Industry Leaders</h3>
+          <div className="relative w-full overflow-hidden mask-linear-fade">
+            {/* Gradient Masks for fade edges */}
+            <div className="absolute top-0 left-0 h-full w-20 bg-gradient-to-r from-white to-transparent z-10"></div>
+            <div className="absolute top-0 right-0 h-full w-20 bg-gradient-to-l from-white to-transparent z-10"></div>
+
+            <div className="flex w-max animate-scroll gap-20 items-center transition-all duration-500">
+              {/* First Set */}
+              {[
+                { src: "/partners/african-union.png", alt: "African Union" },
+                { src: "/partners/pathfinder.png", alt: "Pathfinder" },
+                { src: "/partners/ipdc.png", alt: "IPDC" },
+                { src: "/partners/amibara.png", alt: "Amibara" },
+                { src: "/partners/active-advertising.png", alt: "Active Advertising" },
+                { src: "/partners/undp.png", alt: "UNDP" },
+                { src: "/partners/unesco.png", alt: "UNESCO" }
+              ].map((p, i) => (
+                <div key={i} className="relative w-28 h-28 shrink-0 flex items-center justify-center">
+                  <Image src={p.src} alt={p.alt} width={150} height={100} className="object-contain max-h-24 max-w-full" />
+                </div>
+              ))}
+
+              {/* Duplicate Set for Loop */}
+              {[
+                { src: "/partners/african-union.png", alt: "African Union" },
+                { src: "/partners/pathfinder.png", alt: "Pathfinder" },
+                { src: "/partners/ipdc.png", alt: "IPDC" },
+                { src: "/partners/amibara.png", alt: "Amibara" },
+                { src: "/partners/active-advertising.png", alt: "Active Advertising" },
+                { src: "/partners/undp.png", alt: "UNDP" },
+                { src: "/partners/unesco.png", alt: "UNESCO" }
+              ].map((p, i) => (
+                <div key={`dup-${i}`} className="relative w-28 h-28 shrink-0 flex items-center justify-center">
+                  <Image src={p.src} alt={p.alt} width={150} height={100} className="object-contain max-h-24 max-w-full" />
+                </div>
+              ))}
             </div>
-            <div>
-              <h3 className="text-4xl font-bold text-gtn-teal mb-6">Founded on a Vision of Unity</h3>
-              <p className="text-lg text-gray-700 mb-6">
-                GTN Trading PLC was founded by three visionary sisters who transformed their shared dream into a thriving multi-sector enterprise. Our journey began with a simple yet powerful belief: that collaboration, integrity, and innovation can create solutions that transcend traditional boundaries.
-              </p>
-              <p className="text-lg text-gray-700 mb-6">
-                Today, we stand as a testament to what unity and determination can achieve. From global trade to creative campaigns and unforgettable events, we bring excellence to every endeavor.
-              </p>
-              <p className="text-lg text-gray-700 mb-8">
-                Our family-founded roots inform our approach to business—building lasting relationships, maintaining unwavering integrity, and delivering holistic solutions that empower our partners to succeed.
-              </p>
-              <Link
-                href="/about"
-                className="inline-block bg-gtn-teal text-white px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-200"
-              >
-                Learn More About Us
-              </Link>
-            </div>
+          </div>
+          <div className="text-center mt-12">
+            <Link href="/partners" className="text-gtn-teal font-bold hover:text-gtn-accent transition-colors font-body relative inline-block group">
+              View All Partners
+              <span className="absolute bottom-0 left-0 w-full h-0.5 bg-gtn-accent transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+            </Link>
           </div>
         </div>
       </section>
-      </AnimatedSection>
-
-      {/* Brand Values Section */}
-      <AnimatedSection animation="fade-up" delay={100}>
-      <section className="py-20 bg-gtn-teal">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-white mb-4">Our Core Values</h2>
-            <p className="text-lg text-gtn-cream max-w-2xl mx-auto">
-              The principles that guide every decision we make and every partnership we build.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Unity & Collaboration */}
-            <div className="text-center">
-              <div className="flex justify-center mb-6">
-                <div className="w-20 h-20 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-10 h-10 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                  </svg>
-                </div>
-              </div>
-              <h4 className="text-xl font-semibold text-white mb-3">Unity & Collaboration</h4>
-              <p className="text-gtn-cream">
-                Built on sisterhood, we foster partnerships that create lasting success through teamwork and shared vision.
-              </p>
-            </div>
-
-            {/* Integrity & Trust */}
-            <div className="text-center">
-              <div className="flex justify-center mb-6">
-                <div className="w-20 h-20 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-10 h-10 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                  </svg>
-                </div>
-              </div>
-              <h4 className="text-xl font-semibold text-white mb-3">Integrity & Trust</h4>
-              <p className="text-gtn-cream">
-                Transparency and ethical conduct are the foundation of every relationship we build with our clients and partners.
-              </p>
-            </div>
-
-            {/* Excellence & Quality */}
-            <div className="text-center">
-              <div className="flex justify-center mb-6">
-                <div className="w-20 h-20 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-10 h-10 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                  </svg>
-                </div>
-              </div>
-              <h4 className="text-xl font-semibold text-white mb-3">Excellence & Quality</h4>
-              <p className="text-gtn-cream">
-                We are committed to delivering exceptional results that exceed expectations in every project and partnership.
-              </p>
-            </div>
-
-            {/* Innovation & Growth */}
-            <div className="text-center">
-              <div className="flex justify-center mb-6">
-                <div className="w-20 h-20 bg-gtn-accent rounded-full flex items-center justify-center">
-                  <svg className="w-10 h-10 text-gtn-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                  </svg>
-                </div>
-              </div>
-              <h4 className="text-xl font-semibold text-white mb-3">Innovation & Growth</h4>
-              <p className="text-gtn-cream">
-                We embrace change and continuously evolve, exploring new opportunities to serve our clients better.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      </AnimatedSection>
 
       {/* Final CTA Section */}
       <AnimatedSection animation="scale" delay={100}>
-      <section className="py-20 bg-gtn-cream">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-gtn-teal mb-6">Let&apos;s Build Together</h2>
-          <p className="text-xl text-gray-700 mb-8">
-            Ready to explore how we can create solutions beyond boundaries for your business? We&apos;re here to listen, collaborate, and deliver excellence.
-          </p>
-          <Link
-            href="/contact"
-            className="inline-block bg-gtn-accent text-gtn-teal px-10 py-4 rounded-lg text-lg font-bold hover:bg-opacity-90 transition-all duration-200 shadow-lg"
-          >
-            Contact Us
-          </Link>
-        </div>
-      </section>
+        <section className="py-32 bg-gtn-cream relative overflow-hidden">
+          {/* Decorative Circles */}
+          <div className="absolute -top-10 -right-10 w-64 h-64 border-4 border-gtn-teal/10 rounded-full"></div>
+          <div className="absolute -bottom-10 -left-10 w-96 h-96 border-4 border-gtn-accent/20 rounded-full"></div>
+
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 className="text-5xl font-bold font-heading text-gtn-teal mb-8">Let&apos;s Build Together</h2>
+            <p className="text-2xl text-gray-700 mb-12 font-body font-light">
+              Ready to explore how we can create <span className="text-gtn-teal font-bold">solutions beyond boundaries</span> for your business?
+            </p>
+            <Link
+              href="/quote"
+              className="inline-block border-2 border-gtn-teal text-gtn-teal px-12 py-5 rounded-none rounded-br-2xl text-xl font-bold font-heading hover:bg-gtn-teal hover:text-white transition-all duration-300 shadow-xl hover:-translate-y-2"
+            >
+              Get a Quote
+            </Link>
+          </div>
+        </section>
       </AnimatedSection>
     </div>
   )
 }
+

@@ -6,7 +6,7 @@ export default function Head() {
     name: 'GTN Trading PLC',
     url: siteUrl,
     logo: `${siteUrl}/gtn-hero.png`,
-    telephone: '+251929296548',
+    telephone: '+251982658786',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Addis Ababa',

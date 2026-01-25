@@ -53,24 +53,70 @@ export const metadata = {
   },
 }
 
+
 export const viewport = {
   width: 'device-width',
   initialScale: 1,
   themeColor: '#0f766e',
 }
 
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'GTN Trading PLC',
+  url: 'https://gtntrading.com',
+  logo: 'https://gtntrading.com/gtn-logo.png',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+251-982-658-786',
+    contactType: 'customer service',
+    areaServed: 'ET',
+    availableLanguage: ['en', 'am'],
+  },
+  sameAs: [
+    'https://www.facebook.com/gtntrading',
+    'https://www.linkedin.com/company/gtntrading',
+  ],
+}
+
+
+import { Lato, Merriweather, Montserrat, Roboto } from 'next/font/google'
+
+const lato = Lato({
+  subsets: ['latin'],
+  weight: ['300', '400', '700'],
+  variable: '--font-lato',
+  display: 'swap',
+})
+
+const merriweather = Merriweather({
+  subsets: ['latin'],
+  weight: ['300', '400', '700', '900'],
+  variable: '--font-merriweather',
+  display: 'swap',
+})
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  variable: '--font-montserrat',
+  display: 'swap',
+})
+
+const roboto = Roboto({
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  variable: '--font-roboto',
+  display: 'swap',
+})
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${lato.variable} ${merriweather.variable} ${montserrat.variable} ${roboto.variable}`}>
       <body className="font-lato text-gtn-neutral-dark">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <PageLoader />
         <Header />
         <main>{children}</main>
