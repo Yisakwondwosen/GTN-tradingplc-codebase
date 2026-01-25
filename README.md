@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GTN Trading PLC - Corporate Website
 
 A modern, professional, and fully responsive multi-page corporate website built with Next.js 14 and Tailwind CSS.
@@ -185,3 +186,6 @@ Copyright © 2024 GTN Trading PLC. All rights reserved.
 ---
 
 **Built with ❤️ for GTN Trading PLC**
+=======
+# GTN-tradingplc-codebase
+>>>>>>> f5e79f6ff3fc70d6f226f188d9a77e6b59e41c74
